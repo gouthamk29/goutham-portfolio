@@ -16,6 +16,9 @@ const ThemeContext= createContext<ThemeContextType|null>(null);
 
 function App() {
   const [darkMode,setDarkMode]=useState(true);
+
+
+
   return (
     <ThemeContext value={{darkMode,setDarkMode}}>
       <div>
