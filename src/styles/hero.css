@@ -1,0 +1,69 @@
+.hero-wrapper{
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    background-color: transparent;
+    color:white;
+    padding: 0.75rem;
+    padding-bottom: 4rem;
+    margin: 0;
+}
+
+.hero-intro-main{
+    margin:2rem 1rem;
+    font-size: 2rem;
+    padding-inline: 4rem;
+}
+
+.hero-section-p{
+    margin:1rem;
+    padding-inline:4rem;
+}
+
+.hero-btn{
+    margin: 1rem;
+    display: flex;
+    gap:1rem;
+}
+
+.hero-resume-button{
+    margin-block:0.4rem ;
+    padding:0.5rem 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+}
+
+.hero-github-button{
+    display: flex;
+    margin-block:0.4rem ;
+    align-items: center;
+    gap: 0.4rem;
+    padding:0.5rem 0.75rem;
+    cursor: pointer;
+}
+
+.hero-github-button img{
+    fill:white;
+}
+
+.canvas-element{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    inset: 0;
+    /* background-color: rgba(255, 0, 0, 0.741); */
+    z-index: -1;
+}
+
+@media (max-width:500px){
+    .hero-intro-main{
+        margin-inline:1rem ;
+        padding-inline:1rem ;
+    }
+    .hero-section-p{
+        margin-inline: 1rem;
+        padding-inline: 1rem;
+    }
+}

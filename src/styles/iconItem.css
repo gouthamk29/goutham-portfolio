@@ -1,0 +1,17 @@
+
+.icon-li{
+    list-style: none;
+}
+
+.icon-item{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:0.25rem;
+}
+
+.icon-item img{
+    width: 28px;
+    height: 28px;
+}

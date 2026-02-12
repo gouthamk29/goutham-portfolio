@@ -1,0 +1,15 @@
+.footer-wrapper{
+    /* min-height: 10rem; */
+    /* background-color: rgb(110, 138, 124); */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-wrapper > p{
+    width: 100%;
+    /* background-color: ; */
+    text-align: center;
+}
